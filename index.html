@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIR ROAST | Ultra-Premium Coffee Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">NOIR</div>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">NOIR<span>ROAST</span></a>
+            <div class="nav-links">
+                <a href="#origin" class="nav-link">Origin</a>
+                <a href="#collection" class="nav-link">Collection</a>
+                <a href="#ritual" class="nav-link">Ritual</a>
+                <a href="#visit" class="nav-link">Visit</a>
+            </div>
+            <button class="nav-menu-btn" id="menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <a href="#origin" class="mobile-link">Origin</a>
+            <a href="#collection" class="mobile-link">Collection</a>
+            <a href="#ritual" class="mobile-link">Ritual</a>
+            <a href="#visit" class="mobile-link">Visit</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-grain"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="hero-badge-line"></span>
+                <span class="hero-badge-text">EST. 2019 &mdash; SPECIALTY ROASTERS</span>
+                <span class="hero-badge-line"></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-title-line"><span class="hero-title-word">Where</span> <span class="hero-title-word">Darkness</span></span>
+                <span class="hero-title-line"><span class="hero-title-word">Meets</span> <span class="hero-title-word"><em>Perfection</em></span></span>
+            </h1>
+            <p class="hero-subtitle">An intimate journey through the world's most exceptional single-origin coffees, roasted to obsidian perfection.</p>
+            <a href="#collection" class="hero-cta">
+                <span class="hero-cta-text">Explore Collection</span>
+                <span class="hero-cta-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+            </a>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="hero-scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- Origin Section -->
+    <section class="origin" id="origin">
+        <div class="origin-inner">
+            <div class="section-label">
+                <span class="section-label-number">01</span>
+                <span class="section-label-line"></span>
+                <span class="section-label-text">Our Story</span>
+            </div>
+            <div class="origin-grid">
+                <div class="origin-content">
+                    <h2 class="origin-title reveal-text">Born From<br><em>Obsession</em></h2>
+                    <div class="origin-text reveal-up">
+                        <p>In the shadowed corners of Colombia's highest peaks, we discovered beans that defied everything we knew about coffee. Dark, complex, unapologetically bold.</p>
+                        <p>NOIR ROAST was born from a single belief: that coffee should be an experience that consumes your senses, not merely a morning routine. Every bean we source tells a story of terroir, craft, and unwavering dedication.</p>
+                    </div>
+                    <div class="origin-stats reveal-up">
+                        <div class="origin-stat">
+                            <span class="origin-stat-number">12</span>
+                            <span class="origin-stat-label">Countries Sourced</span>
+                        </div>
+                        <div class="origin-stat">
+                            <span class="origin-stat-number">847</span>
+                            <span class="origin-stat-label">Altitude (meters)</span>
+                        </div>
+                        <div class="origin-stat">
+                            <span class="origin-stat-number">96</span>
+                            <span class="origin-stat-label">Cupping Score</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="origin-visual">
+                    <div class="origin-image-wrapper reveal-scale">
+                        <div class="origin-image" style="background-image: url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80')"></div>
+                        <div class="origin-image-border"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horizontal Marquee -->
+    <section class="marquee-section">
+        <div class="marquee">
+            <div class="marquee-track">
+                <span class="marquee-item">Single Origin</span>
+                <span class="marquee-divider">&diams;</span>
+                <span class="marquee-item">Hand Roasted</span>
+                <span class="marquee-divider">&diams;</span>
+                <span class="marquee-item">Small Batch</span>
+                <span class="marquee-divider">&diams;</span>
+                <span class="marquee-item">Ethically Sourced</span>
+                <span class="marquee-divider">&diams;</span>
+                <span class="marquee-item">Single Origin</span>
+                <span class="marquee-divider">&diams;</span>
+                <span class="marquee-item">Hand Roasted</span>
+                <span class="marquee-divider">&diams;</span>
+                <span class="marquee-item">Small Batch</span>
+                <span class="marquee-divider">&diams;</span>
+                <span class="marquee-item">Ethically Sourced</span>
+                <span class="marquee-divider">&diams;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection" id="collection">
+        <div class="collection-inner">
+            <div class="section-label">
+                <span class="section-label-number">02</span>
+                <span class="section-label-line"></span>
+                <span class="section-label-text">Signature Collection</span>
+            </div>
+            <h2 class="collection-title reveal-text">Crafted for the<br><em>Discerning Palate</em></h2>
+            <div class="collection-grid">
+                <article class="collection-card reveal-up">
+                    <div class="collection-card-image">
+                        <div class="collection-card-img" style="background-image: url('https://images.unsplash.com/photo-1514432324607-a09d9b4aefda?w=600&q=80')"></div>
+                        <div class="collection-card-overlay">
+                            <span class="collection-card-tag">Signature Blend</span>
+                        </div>
+                    </div>
+                    <div class="collection-card-content">
+                        <h3 class="collection-card-title">Midnight Eclipse</h3>
+                        <p class="collection-card-desc">Dark chocolate, black cherry, smoky caramel finish. A full-bodied experience that lingers.</p>
+                        <div class="collection-card-meta">
+                            <span class="collection-card-origin">Colombia &amp; Ethiopia</span>
+                            <span class="collection-card-price">$28</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="collection-card reveal-up">
+                    <div class="collection-card-image">
+                        <div class="collection-card-img" style="background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80')"></div>
+                        <div class="collection-card-overlay">
+                            <span class="collection-card-tag">Single Origin</span>
+                        </div>
+                    </div>
+                    <div class="collection-card-content">
+                        <h3 class="collection-card-title">Velvet Obsidian</h3>
+                        <p class="collection-card-desc">Wild blueberry, dark honey, with a velvety mouthfeel that unfolds in waves.</p>
+                        <div class="collection-card-meta">
+                            <span class="collection-card-origin">Ethiopian Yirgacheffe</span>
+                            <span class="collection-card-price">$34</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="collection-card reveal-up">
+                    <div class="collection-card-image">
+                        <div class="collection-card-img" style="background-image: url('https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&q=80')"></div>
+                        <div class="collection-card-overlay">
+                            <span class="collection-card-tag">Limited Edition</span>
+                        </div>
+                    </div>
+                    <div class="collection-card-content">
+                        <h3 class="collection-card-title">Shadow Reserve</h3>
+                        <p class="collection-card-desc">Aged bourbon barrel notes, toasted walnut, with a whisper of vanilla that haunts.</p>
+                        <div class="collection-card-meta">
+                            <span class="collection-card-origin">Sumatra Mandheling</span>
+                            <span class="collection-card-price">$42</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Ritual Section (Pinned/Horizontal) -->
+    <section class="ritual" id="ritual">
+        <div class="ritual-inner">
+            <div class="section-label">
+                <span class="section-label-number">03</span>
+                <span class="section-label-line"></span>
+                <span class="section-label-text">The Experience</span>
+            </div>
+            <h2 class="ritual-title reveal-text">The Sacred<br><em>Ritual</em></h2>
+            <div class="ritual-steps">
+                <div class="ritual-step">
+                    <div class="ritual-step-number">I</div>
+                    <div class="ritual-step-content">
+                        <h3>Source</h3>
+                        <p>We travel to the world's most remote growing regions, selecting only the top 1% of harvested beans at peak ripeness.</p>
+                    </div>
+                    <div class="ritual-step-visual">
+                        <div class="ritual-step-img" style="background-image: url('https://images.unsplash.com/photo-1524350876685-274059332603?w=500&q=80')"></div>
+                    </div>
+                </div>
+                <div class="ritual-step">
+                    <div class="ritual-step-number">II</div>
+                    <div class="ritual-step-content">
+                        <h3>Roast</h3>
+                        <p>Each batch is hand-roasted in small quantities, monitoring every degree of temperature to achieve our signature darkness.</p>
+                    </div>
+                    <div class="ritual-step-visual">
+                        <div class="ritual-step-img" style="background-image: url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=500&q=80')"></div>
+                    </div>
+                </div>
+                <div class="ritual-step">
+                    <div class="ritual-step-number">III</div>
+                    <div class="ritual-step-content">
+                        <h3>Rest</h3>
+                        <p>Patience defines us. Our beans rest for precisely 14 days, allowing complex flavors to develop their full potential.</p>
+                    </div>
+                    <div class="ritual-step-visual">
+                        <div class="ritual-step-img" style="background-image: url('https://images.unsplash.com/photo-1501747315-124a0eaca060?w=500&q=80')"></div>
+                    </div>
+                </div>
+                <div class="ritual-step">
+                    <div class="ritual-step-number">IV</div>
+                    <div class="ritual-step-content">
+                        <h3>Serve</h3>
+                        <p>The final pour. A moment of reverence where heat meets craft, and every cup becomes an unforgettable experience.</p>
+                    </div>
+                    <div class="ritual-step-visual">
+                        <div class="ritual-step-img" style="background-image: url('https://images.unsplash.com/photo-1521302080334-4bebac2763a6?w=500&q=80')"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-inner">
+            <div class="section-label">
+                <span class="section-label-number">04</span>
+                <span class="section-label-line"></span>
+                <span class="section-label-text">Voices</span>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-item active">
+                    <blockquote class="testimonial-quote reveal-text">
+                        &ldquo;NOIR ROAST didn't just change how I drink coffee. It changed how I <em>experience</em> mornings entirely.&rdquo;
+                    </blockquote>
+                    <div class="testimonial-author reveal-up">
+                        <span class="testimonial-author-name">Alexandra Chen</span>
+                        <span class="testimonial-author-title">Michelin-Star Chef, NYC</span>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <blockquote class="testimonial-quote">
+                        &ldquo;The depth of flavor is unlike anything I've encountered in thirty years of coffee sourcing. This is art in a cup.&rdquo;
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <span class="testimonial-author-name">Marcus Wellingham</span>
+                        <span class="testimonial-author-title">Master Sommelier</span>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <blockquote class="testimonial-quote">
+                        &ldquo;I flew to their roastery expecting to be impressed. I left in a state of reverence. This is the future of specialty coffee.&rdquo;
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <span class="testimonial-author-name">Yuki Tanaka</span>
+                        <span class="testimonial-author-title">Coffee Critic, Tokyo</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-nav-btn active" data-index="0"></button>
+                <button class="testimonial-nav-btn" data-index="1"></button>
+                <button class="testimonial-nav-btn" data-index="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Section -->
+    <section class="visit" id="visit">
+        <div class="visit-inner">
+            <div class="section-label">
+                <span class="section-label-number">05</span>
+                <span class="section-label-line"></span>
+                <span class="section-label-text">Find Us</span>
+            </div>
+            <div class="visit-grid">
+                <div class="visit-content">
+                    <h2 class="visit-title reveal-text">Step Into<br><em>The Darkness</em></h2>
+                    <p class="visit-desc reveal-up">Our flagship roastery and tasting room awaits. An immersive space designed for those who seek more than just a cup of coffee.</p>
+                    <div class="visit-details reveal-up">
+                        <div class="visit-detail">
+                            <span class="visit-detail-label">Location</span>
+                            <span class="visit-detail-value">127 Shadow Lane<br>Brooklyn, NY 11201</span>
+                        </div>
+                        <div class="visit-detail">
+                            <span class="visit-detail-label">Hours</span>
+                            <span class="visit-detail-value">Mon &ndash; Fri: 7am &ndash; 8pm<br>Sat &ndash; Sun: 8am &ndash; 9pm</span>
+                        </div>
+                        <div class="visit-detail">
+                            <span class="visit-detail-label">Reservations</span>
+                            <span class="visit-detail-value">hello@noirroast.com<br>+1 (718) 555-0199</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="visit-visual reveal-scale">
+                    <div class="visit-image" style="background-image: url('https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=800&q=80')"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">NOIR<span>ROAST</span></span>
+                    <p class="footer-tagline">Where darkness meets perfection.</p>
+                </div>
+                <div class="footer-newsletter">
+                    <span class="footer-newsletter-label">Join the inner circle</span>
+                    <form class="footer-newsletter-form">
+                        <input type="email" placeholder="Your email" class="footer-newsletter-input" aria-label="Email address">
+                        <button type="submit" class="footer-newsletter-btn" aria-label="Subscribe">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="footer-copy">&copy; 2024 NOIR ROAST. All rights reserved.</span>
+                <div class="footer-socials">
+                    <a href="#" class="footer-social" aria-label="Instagram">IG</a>
+                    <a href="#" class="footer-social" aria-label="Twitter">TW</a>
+                    <a href="#" class="footer-social" aria-label="Pinterest">PT</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
